@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><defs><clipPath id="tilei"><rect width="1024" height="1024"/></clipPath>
+<clipPath id="fi"><rect x="198" y="120" width="437" height="784" rx="218.5"/></clipPath>
+<mask id="nfi" maskUnits="userSpaceOnUse" x="-200" y="-200" width="1500" height="1500"><rect x="-200" y="-200" width="1500" height="1500" fill="#fff"/><g fill="#000"><rect x="198" y="120" width="437" height="784" rx="218.5"/></g></mask></defs>
+<g clip-path="url(#tilei)"><rect width="1024" height="1024" fill="#EFE8DF"/>
+<g fill="#DDD2C4"><rect x="198" y="120" width="437" height="784" rx="218.5"/></g>
+<g stroke="#5A4A3F" mask="url(#nfi)"><rect x="453" y="370" width="371" height="470" rx="185.5" fill="none" stroke-width="66" stroke-linecap="round" pathLength="1000" stroke-dasharray="866.5 133.5" stroke-dashoffset="705.3"/></g><circle cx="824" cy="575.0" r="30" fill="#5A4A3F"/>
+<g stroke="#EFE8DF" clip-path="url(#fi)"><rect x="453" y="370" width="371" height="470" rx="185.5" fill="none" stroke-width="66" stroke-linecap="round" pathLength="1000" stroke-dasharray="866.5 133.5" stroke-dashoffset="705.3"/><line x1="0" y1="393" x2="298" y2="393" stroke-width="66" stroke-linecap="round"/></g></g></svg>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>foli closet app</title>
+<meta name="claude:search" content="Home page for foli, a closet and outfit planner app for iPhone and iPad. Warm oat and espresso landing page with large clothing photos, an outfit that changes with a button, shown as clothes and as a sketch, a real app screen, a week of planned outfits, and trips, try-on, outfit logging and widgets.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Photograph your clothes once. foli picks outfits from your own closet for the weather and the day ahead.">
+<meta name="theme-color" content="#efe8df">
+<meta property="og:title" content="foli closet app"><meta property="og:description" content="Photograph your clothes once. foli picks outfits from your own closet for the weather and the day ahead.">
+<link rel="canonical" href="https://fitfoli.com/">
+<link rel="icon" href="img/icon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Outfit:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero" id="hero"><nav class="in" aria-label="Main"><a class="logo" href="index.html"><img src="img/foli-lockup.svg" alt="foli home"></a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+<div class="in main"><div class="say">
+<h1>Outfits from the clothes you already own</h1>
+<p class="lead">Photograph your closet once. foli puts outfits together for the weather, and sketches each one on a figure with your coloring and shape.</p>
+<span class="pill">Coming soon to iPhone and iPad</span></div>
+<div class="card"><div class="both"><div class="stage" id="stage"></div><img class="fig" id="fig" src="img/fit-h1.webp" alt="" width="264" height="849"></div><div class="cap"><div aria-live="polite"><b id="name"></b><span id="why"></span></div><button id="next" type="button">Show another outfit</button></div></div>
+</div></header>
+<main>
+<section class="closet"><div class="in"><div class="say">
+<h2>Every piece, on your phone</h2>
+<p class="lead">Scroll your closet from the sofa, the store or the suitcase.</p>
+<ul class="steps"><li><b>Add a lot at once</b>Take photos, choose an album, or share pictures from another app.</li><li><b>Backgrounds disappear</b>foli cuts out each piece and fills in its type, colors, pattern and fit. You can edit all of it.</li><li><b>Find it fast</b>Sort and filter by color, season, type and more.</li></ul></div>
+<div class="phone"><img src="img/closet-screen.webp" alt="The foli closet screen: rows of sweaters and pants, sorted by type" width="690" height="1500"></div></div></section>
+<section class="week"><div class="in head"><h2>Plan the week, then stop thinking about it</h2><p class="lead">Put outfits on the calendar, see the forecast for each day, and look back at what you wore.</p></div><ul class="in days" id="days" tabindex="0" aria-label="A sample week of outfits"></ul></section>
+<section class="four">
+<article style="background:var(--sand)"><h3>Pack for the trip’s weather</h3><p>Give foli your dates and city. It plans an outfit for each day and writes the packing list.</p><div class="pic pack" id="pack"></div></article>
+<article style="background:var(--caramel)"><h3>Try it on before you buy</h3><p>Add something from a store and see the outfits it makes with clothes you own.</p><div class="pic row"><img src="img/P1204.webp" alt="A striped skirt from a store"><span class="plus" aria-hidden="true">+</span><img src="img/P1123.webp" alt="A red sweater from your closet" style="height:58%"><span class="plus" aria-hidden="true">=</span><img src="img/fit-t1.webp" alt="The outfit they make, as a sketch"></div></article>
+<article style="background:var(--tan)"><h3>Build around one piece</h3><p>Pin the coat you’re dying to wear. Style Me suggests outfits that include it, each with a short reason.</p><div class="pic row"><img src="img/P1100.webp" alt="A plaid coat"><img src="img/P1051.webp" alt="Black velvet pants" style="height:88%"><img src="img/P0648.webp" alt="Black ankle boots" style="height:34%;align-self:end"><img src="img/fit-t2.webp" alt="The coat in an outfit, as a sketch"></div></article>
+<article style="background:var(--oat)"><h3>See it on your Home Screen</h3><p>Widgets show today’s outfit, the week ahead, or a few ideas to choose from.</p><div class="pic wid"><div><b>Today<span>Birthday lunch</span></b><img src="img/P1196.webp" alt="An orange dress" style="left:10%;height:60%"><img src="img/fit-w6.webp" alt="Today’s outfit as a sketch" style="right:10%;height:64%"></div><div><b>Tomorrow<span>Work</span></b><img src="img/P1165.webp" alt="A blue sweater" style="left:9%;height:30%;bottom:39%"><img src="img/P1058.webp" alt="Navy pants" style="left:18%;height:33%"><img src="img/fit-w1.webp" alt="Tomorrow’s outfit as a sketch" style="right:10%;height:64%"></div></div></article>
+</section>
+<section class="private"><div class="in"><h2>Nobody sees your closet but you</h2><div><p class="lead">Your photos and outfits stay on your device. There’s no account, no ads and no tracking, and cutouts and outfit ideas work without a connection.</p><a href="privacy.html">Read the privacy policy</a></div></div></section>
+</main>
+<footer><div class="in"><img src="img/foli-lockup-reversed.svg" alt="foli"><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a><p>© 2026 foli. Outfits shown are samples. Clothing photos, with backgrounds removed: Vibrent Clothes Rental Dataset and Amazon Berkeley Objects, both <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Weather data by <a href="https://open-meteo.com/">Open-Meteo</a>.</p></div></footer>
+<script>
+{
+const $=id=>document.getElementById(id);
+// piece, left %, top %, height % of the picture
+const looks=[
+{n:'Blue sweater, pink pants, navy trench',w:'Cool and dry, for a day at work',p:[['P1145',61,0,74],['P0991',24,30,70],['P1165',3,0,50],['R3691',1,66,25],['R3487',66,79,19]]},
+{n:'Black tiered dress, pink heels',w:'Warm evening, for date night',p:[['P0981',13,0,99],['R3288',59,12,30],['P0684',60,70,15]]},
+{n:'Printed knit, velvet pants, boots',w:'Cold and clear, for the weekend',p:[['P1051',33,28,72],['P1171',4,0,50],['R3575',65,6,46],['P0648',66,62,36]]},
+{n:'Orange midi dress, rust heels',w:'Sunny and warm, for a birthday lunch',p:[['P1196',2,0,99],['N2070',56,42,20]]}];
+const alts={P0991:'Pink pants',P1165:'Blue sweater',R3691:'Red bag',R3487:'Brown loafers',P0981:'Black dress',R3288:'Pink bag',P0684:'Pink heels',P1051:'Black velvet pants',P1171:'Printed sweater',R3575:'Brown bag',P0648:'Black boots',P1196:'Orange dress',R3611:'Straw hat',N2070:'Rust heels',P1058:'Navy pants',P1168:'Blue wrap dress',R3626:'Cream flats',P1123:'Red sweater',P1145:'Navy trench coat',P1205:'Striped sweater',Q0168:'Brown boots',P1109:'Pink sweater',R3705:'Pink tote',P1174:'Lilac dress',N2062:'Black heels'};
+const lay=p=>p.map(([f,x,y,h])=>`<img src="img/${f}.webp" alt="${alts[f]}" style="left:${x}%;top:${y}%;height:${h}%">`).join('');
+let at=0;
+const show=()=>{const l=looks[at];$('fig').src=`img/fit-h${at+1}.webp`;$('fig').alt='Sketch of the outfit: '+l.n;$('stage').innerHTML=lay(l.p);$('name').textContent=l.n;$('why').textContent=l.w};
+$('next').addEventListener('click',()=>{at=(at+1)%looks.length;show()});show();
+addEventListener('load',()=>looks.forEach((l,i)=>[['fit-h'+(i+1)],...l.p].forEach(p=>{new Image().src=`img/${p[0]}.webp`})));
+const sep=(t,b,s)=>[[b,30,30,56],[t,4,0,38],[s,34,88,10]],dress=(d,s)=>[[d,18,0,80],[s,32,86,11]];
+const week=[['Mon','54°',sep('P1165','P1058','R3487')],['Tue','61°',sep('P1205','P0991','R3626')],['Wed','68°',dress('P1168','N2062')],['Thu','52°',sep('P1171','P1051','Q0168')],['Fri','72°',dress('P0981','P0684')],['Sat','75°',dress('P1196','N2070')],['Sun','63°',sep('P1109','P1204','R3626')]];
+$('days').innerHTML=week.map(([d,t,p],i)=>`<li><b>${d}</b><span>${t}</span><div class="day">${lay(p)}</div><img class="fig" src="img/fit-w${i+1}.webp" alt="The same outfit as a sketch"></li>`).join('');
+$('pack').innerHTML=['P1205','P0991','P1174','P1145','R3487','R3611','P1109','R3705'].map(f=>`<img src="img/${f}.webp" alt="${alts[f]}">`).join('');
+}
+</script>
+</body>
+</html>
