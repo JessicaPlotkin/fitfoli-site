@@ -1,4 +1,4 @@
-:root{color-scheme:light;--ink:#221d19;--espresso:#5a4a3f;--oat:#efe8df;--card:#fbf9f6;--sand:#ddd2c4;--tan:#b9a796;--caramel:#c8a98a}
+:root{color-scheme:light;--ink:#221d19;--espresso:#5a4a3f;--oat:#efe8df;--card:#fbf9f6}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--card);color:var(--ink);font:17px/1.55 Figtree,"Avenir Next",system-ui,sans-serif;overflow-x:clip}
@@ -14,11 +14,12 @@ nav .logo{margin-right:auto}nav img{height:46px;width:auto}
 nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:500;text-decoration:none}nav a:not(.logo):hover{text-decoration:underline}
 @media(max-width:480px){nav{gap:4px 18px}nav img{height:40px}}
 
-.hero{background:var(--oat)}
+.hero,.page header{background:var(--espresso);color:var(--card)}
+.hero :focus-visible,.page header :focus-visible{outline-color:var(--card)}
 .hero .main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px 56px;align-items:center;padding-block:8px clamp(32px,4vw,56px)}
 .hero .say{display:grid;gap:22px;justify-items:start}
-.pill{background:var(--espresso);color:var(--card);border-radius:26px;padding:13px 24px;font-weight:600}
-.card{background:var(--card);border-radius:36px;padding:clamp(18px,2.4vw,32px)}
+.pill{background:var(--card);color:var(--espresso);border-radius:26px;padding:13px 24px;font-weight:600}
+.card{background:var(--card);color:var(--ink);border-radius:36px;padding:clamp(18px,2.4vw,32px)}
 .both{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(0,1fr);gap:4%;align-items:center}.both .fig{width:100%}
 .stage{position:relative;aspect-ratio:1/.98;width:100%}
 .stage img,.day img{position:absolute;width:auto;max-width:none;filter:drop-shadow(0 10px 12px #33231b38)}
@@ -30,7 +31,7 @@ button{font:600 17px Figtree,"Avenir Next",system-ui,sans-serif;color:var(--card
 .closet{overflow:clip}
 .closet .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(32px,6vw,96px);align-items:center}
 .closet .say{display:grid;gap:20px;padding-block:clamp(56px,8vw,120px)}
-.steps{margin:8px 0 0;padding:0;list-style:none}.steps li{padding:16px 0;border-top:2px solid var(--sand)}.steps b{font-weight:600;font-size:19px;display:block}
+.steps{margin:8px 0 0;padding:0;list-style:none}.steps li{padding:16px 0;border-top:2px solid #5a4a3f2e}.steps b{font-weight:600;font-size:19px;display:block}
 .phone{align-self:end;justify-self:center;width:min(400px,84%);height:clamp(520px,56vw,720px);overflow:hidden;padding:12px 12px 0;background:#17110e;border-radius:60px 60px 0 0;box-shadow:0 0 0 2px #5b4a40,0 24px 60px #33231b40}
 .phone img{width:100%;height:auto;border-radius:48px 48px 0 0}
 @media(max-width:860px){.closet .in{grid-template-columns:minmax(0,1fr);gap:0}.closet .say{padding-bottom:40px}.phone{height:560px}}
@@ -44,14 +45,14 @@ button{font:600 17px Figtree,"Avenir Next",system-ui,sans-serif;color:var(--card
 .day img{filter:drop-shadow(0 4px 5px #33231b30)}
 @media(max-width:1000px){.week .head{grid-template-columns:minmax(0,1fr)}.days{width:100%;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(190px,46%);overflow-x:auto;padding-inline:max(18px,5vw);scrollbar-width:none}}
 
-.four{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-.four article{padding:clamp(32px,5vw,72px) max(18px,5vw);display:grid;gap:12px;align-content:start;overflow:clip}
+.four{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(12px,1.6vw,22px);background:var(--oat);padding:clamp(18px,4vw,56px) max(18px,5vw)}
+.four article{background:var(--card);border-radius:36px;padding:clamp(26px,3.6vw,52px);display:grid;gap:12px;align-content:start;overflow:clip}
 .four p{max-width:40ch}
 .pic{position:relative;height:clamp(280px,30vw,400px);margin-top:20px}
 .row{display:flex;align-items:center;justify-content:center;gap:3%}.row img{height:100%;width:auto;flex:0 1 auto;object-fit:contain;filter:drop-shadow(0 8px 10px #33231b30)}
-.pack{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:10px;background:var(--card);border-radius:28px;padding:18px}.pack img{width:100%;height:100%;object-fit:contain}
+.pack{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:10px;background:var(--oat);border-radius:28px;padding:18px}.pack img{width:100%;height:100%;object-fit:contain}
 .plus{font:500 52px Outfit,system-ui,sans-serif}
-.wid{display:flex;align-items:center;justify-content:center;gap:18px}.wid>div{position:relative;background:var(--card);border-radius:34px;height:min(100%,250px);aspect-ratio:1/1.12;box-shadow:0 14px 30px #33231b26}.wid b{position:absolute;left:18px;top:14px;font-weight:600;line-height:1.25;z-index:1}.wid b span{font-weight:400;display:block;font-size:15px}
+.wid{display:flex;align-items:center;justify-content:center;gap:18px}.wid>div{position:relative;background:var(--oat);border-radius:34px;height:min(100%,250px);aspect-ratio:1/1.12}.wid b{position:absolute;left:18px;top:14px;font-weight:600;line-height:1.25;z-index:1}.wid b span{font-weight:400;display:block;font-size:15px}
 .wid img{position:absolute;bottom:14px;height:64%;width:auto}
 @media(max-width:480px){.both{grid-template-columns:minmax(0,2.2fr) minmax(0,1fr)}.hero .main{width:calc(100% - 24px)}.hero .say{padding-inline:8px}.pic{height:230px}.plus{font-size:32px}}
 @media(max-width:760px){.four{grid-template-columns:minmax(0,1fr)}.wid{gap:12px}.wid>div{height:200px}}
@@ -63,7 +64,7 @@ button{font:600 17px Figtree,"Avenir Next",system-ui,sans-serif;color:var(--card
 footer{background:var(--ink);color:#e9ddd2;padding-block:28px 40px;font-size:15px}
 footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;border-top:2px solid #6a5548;padding-top:24px}footer img{height:42px;margin-right:auto}footer .in>a{display:inline-flex;align-items:center;min-height:44px}footer p{flex-basis:100%;max-width:none}
 
-.page header{background:var(--oat);padding-bottom:clamp(32px,5vw,64px)}.page header p{margin-top:14px}
+.page header{padding-bottom:clamp(32px,5vw,64px)}.page header p{margin-top:14px}
 .doc{padding-block:clamp(36px,5vw,72px)}.doc>*{max-width:68ch}.doc h2{font-size:26px;letter-spacing:-.01em;margin:34px 0 8px}.doc h2:first-child{margin-top:0}.doc ul{margin:8px 0 0;padding-left:20px}.doc li+li{margin-top:6px}.doc p+p,.doc ul+p{margin-top:10px}
 .page footer .in{border:0;padding-top:0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
