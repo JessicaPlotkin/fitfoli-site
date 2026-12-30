@@ -20,7 +20,7 @@ nav a{display:inline-flex;align-items:center;min-height:44px;font-weight:500;tex
 .hero .say{display:grid;gap:22px;justify-items:start}
 .pill{background:var(--card);color:var(--espresso);border-radius:26px;padding:13px 24px;font-weight:600}
 .card{background:var(--card);color:var(--ink);border-radius:36px;padding:clamp(18px,2.4vw,32px)}
-.both{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(0,1fr);gap:4%;align-items:center}.both .fig{width:100%}
+.both{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(0,1.12fr);gap:4%;align-items:center}.both .fig{width:100%}
 .stage{position:relative;aspect-ratio:1/.98;width:100%}
 .stage img,.day img{position:absolute;width:auto;max-width:none;filter:drop-shadow(0 10px 12px #33231b38)}
 .cap{display:flex;gap:14px 20px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:20px}
